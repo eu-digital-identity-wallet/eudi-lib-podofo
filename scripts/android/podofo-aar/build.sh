@@ -117,16 +117,6 @@ for ABI in "${ANDROID_ARCHS[@]}"; do
 done
 
 
-# # Create AndroidManifest.xml
-# cat > "$TEMP_DIR/AndroidManifest.xml" << EOF
-# <?xml version="1.0" encoding="utf-8"?>
-# <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-#     package="com.podofo.android">
-#     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-#     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-# </manifest>
-# EOF
-
 # mkdir -p "$JAVA_CLASSES_DIR"
 
 # # Compile Java class
